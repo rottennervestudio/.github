@@ -2,7 +2,7 @@
 
 Independent game studio in Easley, South Carolina.
 
-Our first game is **Rustcoil**, a mobile action roguelite, targeting Google Play in March 2027, with iOS afterward.
+Our first game is **Rustcoil**, a mobile action roguelite, targeting Google Play in March 2027, with iOS afterward. In Rustcoil, you hold the fence at Bunker 7 against the Reclaimers, BoreWorks drill-worms still following Directive 01: "Reclaim all metal."
 
 ## Links
 
